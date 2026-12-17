@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- высота нижнего меню -->
+    <dimen name="tabbar_height">116dp</dimen>
+    <!-- отступ снизу у прокручиваемых разделов, чтобы последний элемент не прятался под меню -->
+    <dimen name="tabbar_space">132dp</dimen>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Светлая палитра: белый фон, насыщенные оранжевые акценты (белый текст на них хорошо читается) -->
+<resources>
+    <color name="bg">#FAF6F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card">#F2E8DF</color>
+    <color name="line">#E9DCCF</color>
+    <color name="text">#2A1D14</color>
+    <color name="muted">#857060</color>
+    <color name="accent">#D4631C</color>
+    <color name="accent_light">#E98A42</color>
+    <color name="accent_dark">#A44812</color>
+    <color name="accent_soft">#FBE1CB</color>
+    <color name="on_accent">#FFFFFF</color>
+    <!-- обычные столбцы диаграммы и начало линии графика -->
+    <color name="slate">#F0C29A</color>
+    <color name="mist">#E59A5C</color>
+    <color name="white">#FFFFFF</color>
+
+
+    <!-- полупрозрачный «матовый» фон нижнего меню -->
+    <color name="glass">#D6F7F0E9</color>
+
+    <!-- цвета статусов посещаемости: зелёный, красный, жёлтый, синий -
+         приглушённые, в тёплом тоне приложения (не «чистые» цвета) -->
+    <color name="present">#6E9A4E</color>
+    <color name="unexcused">#C4503A</color>
+    <color name="excused">#D9A13A</color>
+    <color name="illness">#5A8BAA</color>
+
+    <!-- кольцевые диаграммы: те же цвета, что и у статусов -->
+    <color name="chart_present">@color/present</color>
+    <color name="chart_unexcused">@color/unexcused</color>
+    <color name="chart_excused">@color/excused</color>
+    <color name="chart_illness">@color/illness</color>
+
+    <!-- новогодние «Итоги года» (на них - белый текст) -->
+    <color name="winter_1">#E07A30</color>
+    <color name="winter_2">#A44812</color>
+    <color name="winter_3">#C85A1E</color>
+    <color name="winter_4">#4D7FB3</color>
+    <color name="winter_5">#27426A</color>
+    <color name="festive_red">#D2452E</color>
+    <color name="festive_dark">#7E271F</color>
+</resources>

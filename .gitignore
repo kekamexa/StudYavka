@@ -1,0 +1,7 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+/README.md
+/app/src/main/assets/db.properties

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 8.1 и новее: светлая системная полоса навигации внизу -->
+<resources>
+    <style name="Theme.StudYavka" parent="Base.Theme.StudYavka">
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
